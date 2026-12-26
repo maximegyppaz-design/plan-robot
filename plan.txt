@@ -1,0 +1,9 @@
+actif=BTCUSD
+numero=0
+sens=AUCUN
+zone_bas=0
+zone_haut=0
+stop=0
+expire=
+ecrit=2026.12.26
+fin=ok
